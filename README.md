@@ -10,7 +10,13 @@ To train a new model using this program:
 1. Replace `dataset/preprocess/processed_matches.csv` with your new preprocessed dataset.
    - The dataset must contain all of the same input features used during training and follow the same formatting as the processed_matches.csv
 
+2. 
+
 2. From the project's root directory, run:
+```bash
+pip install requirements.txt
+```
+then run
 
 ```bash
 python src/main.py
