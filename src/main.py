@@ -22,8 +22,6 @@ from sklearn.model_selection import (
 from sklearn.pipeline import Pipeline
 from sklearn.preprocessing import OneHotEncoder
 
-
-# Gets the project root regardless of where the script is run from.
 PROJECT_ROOT = Path(__file__).resolve().parent.parent
 
 DATA_PATH = (
@@ -52,7 +50,7 @@ def create_run_paths() -> dict:
 
     run_results_directory = RESULTS_DIRECTORY / run_id
 
-    # Create folders automatically if they do not already exist.
+    #Create Folders
     MODELS_DIRECTORY.mkdir(parents=True, exist_ok=True)
     run_results_directory.mkdir(parents=True, exist_ok=True)
 
@@ -103,7 +101,6 @@ def prepare_features(df: pd.DataFrame):
 
     return X, y, game_ids
 
-
 def build_model_pipeline(X: pd.DataFrame) -> Pipeline:
     """Create the preprocessing and Gradient Boosting pipeline."""
 
@@ -130,7 +127,7 @@ def build_model_pipeline(X: pd.DataFrame) -> Pipeline:
                 "imputer",
                 SimpleImputer(strategy="median"),
             ),
-        ]
+            ]
     )
 
     categorical_pipeline = Pipeline(
