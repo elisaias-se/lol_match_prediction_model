@@ -1,0 +1,20 @@
+{
+  "input_file": "dataset/league_data.xlsx",
+  "participant_rows": 40412,
+  "unique_game_ids": 4044,
+  "valid_complete_matches": 3047,
+  "removed_matches": 997,
+  "removal_reasons": {
+    "removed_invalid_or_missing_roles": 991,
+    "removed_not_exactly_10_players": 6
+  },
+  "output_columns": 234,
+  "output_file": "processed_matches.csv",
+  "notes": [
+    "Each output row represents one complete match.",
+    "Team 1 is team_id 100 and Team 2 is team_id 200.",
+    "Only pre-match features are included.",
+    "champion_mastery_tokensEarned is excluded.",
+    "Missing optional player statistics remain blank for later model imputation."
+  ]
+}
