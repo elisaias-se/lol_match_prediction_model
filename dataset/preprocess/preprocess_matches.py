@@ -36,6 +36,7 @@ ROLE_OUTPUT_NAMES = {
     "BOTTOM": "bottom",
     "UTILITY": "support",
 }
+
 TEAM_OUTPUT_NAMES = {100: "team1", 200: "team2"}
 
 TIER_BASE = {
@@ -63,7 +64,6 @@ PLAYER_NUMERIC_FEATURES = (
     "champion_mastery_points",
 )
 
-
 def column_index(cell_reference: str) -> int:
     letters = re.match(r"([A-Z]+)", cell_reference)
     if not letters:
@@ -72,7 +72,6 @@ def column_index(cell_reference: str) -> int:
     for character in letters.group(1):
         value = value * 26 + ord(character) - 64
     return value - 1
-
 
 def normalize_game_id(value: object) -> str:
     if value is None:
@@ -87,6 +86,7 @@ def normalize_game_id(value: object) -> str:
     except InvalidOperation:
         pass
     return text
+
 
 
 def to_float(value: object) -> float | None:
@@ -118,7 +118,6 @@ def to_bool_int(value: object) -> int | None:
     if text in {"0", "false", "no", "loss"}:
         return 0
     return None
-
 
 def rank_score(tier: object, division: object) -> float | None:
     tier_text = "" if tier is None else str(tier).strip().upper()

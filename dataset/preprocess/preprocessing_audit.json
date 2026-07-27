@@ -13,8 +13,6 @@
   "notes": [
     "Each output row represents one complete match.",
     "Team 1 is team_id 100 and Team 2 is team_id 200.",
-    "Only pre-match features are included.",
-    "champion_mastery_tokensEarned is excluded.",
-    "Missing optional player statistics remain blank for later model imputation."
+    "Only pre-match features are included."
   ]
 }
